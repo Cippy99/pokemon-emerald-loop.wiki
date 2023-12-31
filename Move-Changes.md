@@ -1,0 +1,33 @@
+Here's a list of moves that has been modified. All moves not listed here remain the same as in gen 9.
+- Double Slap: 15BP -> 20BP - 85% -> 100%
+- Comet Punch: 85% -> 100% - Normal -> Fighting
+- Mega Punch: 80BP -> 85BP - 85% -> 100%
+- Vise Grip: Normal -> Steel
+- Razor Wind: Does not require a charge turn
+- Cut: 50BP -> 60BP - Normal -> Grass
+- Fly: 95% -> 100%
+- Bind: 15BP -> 45BP - 85% -> 100%
+- Slam: 80BP -> 85BP - 75% -> 100%
+- Mega Kick: 75% -> 85%
+- Jump Kick: Recoil reduced from 1/2 to 1/3
+- Rolling Kick: 60BP -> 70BP - 85% -> 100%
+- Fury Attack: 15BP -> 20BP - 85% -> 100%
+- Wrap: 15BP -> 45BP - 90% -> 100%
+- Take Down: 90BP -> 100BP - 85% -> 100%
+- Twinneedle: 25BP -> 35BP
+- Pin Missile: 95% -> 100%
+- Supersonic: 55% -> 85%
+- Drill Peck: High critical-hit ratio
+- Submission: 80BP -> 90BP - 80% -> 100%
+- Absorb: 20BP -> 35BP
+- Mega Drain: 40BP -> 55BP
+- Razor Leaf: 95% -> 100%
+- Fire Spin: 35BP -> 45BP - 85% -> 100%
+- Egg Bomb: 75% -> 90% - Normal -> Grass - Physical -> Special
+- Sludge: Special -> Physical
+- Bone Club: 65BP -> 75BP - 85% -> 100%
+- Clamp: 35BP -> 45BP - 85% -> 100%
+- Constrict: 10BP -> 50BP - 100% chance to lower Speed
+- High Jump Kick: Recoil reduced from 1/2 to 1/3
+- Barrage: 15BP -> 20BP - 85% -> 100%
+- Fury Swipes: 18BP -> 20BP - 80% -> 100%
