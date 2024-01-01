@@ -58,6 +58,7 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Assurance: 60BP -> 65BP
 - Aqua Tail: 90% -> 95%
 - Air Slash: 95% -> 100%
+- Dragon Pulse: 85BP -> 90BP
 - Thunder Fang: 95% -> 100%
 - Ice Fang: 95% -> 100%
 - Fire Fang: 95% -> 100%
@@ -74,3 +75,24 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Leaf Tornado: 65B -> 70BP - 85% -> 90%
 - Tail Slap: 85% -> 100%
 - Gear Grind: 85% -> 90%
+### Gev VI
+- Belch: 90% -> 100%
+- Infestation: 20BP -> 45BP
+### Gen VII
+- Spirit Shackle: 80BP -> 85BP
+- High Horsepower: 95% -> 100%
+### Gen VIII
+- Dragon Darts: 50BP -> 45BP
+- Bolt Beak: 85BP -> 75BP - Now it does 1.5x dmg instead of 2x if target already attacked
+- Fishious Rend: 85BP -> 75BP - Now it does 1.5x dmg instead of 2x if target already attacked and it's not boosted by Strong Jaw
+- Drum Beating: 80BP -> 70BP
+- Snap Trap: 35BP -> 45BP
+- Pyro Ball: 120BP -> 110BP
+- Apple Acid: 80BP -> 75BP
+- Grav Apple: 80BP -> 75BP
+- Strange Steam: 95% -> 100%
+- Rising Voltage: If electric terrain is active, move is boosted by 1.5x instead of 2x
+- Esper Wing: 80BP -> 75 BP
+- Triple Arrows: 90BP -> 80BP - 50% Chance to lower Def. -> 30% - 30% Chance to flinch -> 20%
+
+
