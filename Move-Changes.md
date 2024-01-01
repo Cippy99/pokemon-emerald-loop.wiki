@@ -66,3 +66,11 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Mirror Shot: 65B -> 70BP - 85% -> 90%
 - Rock Climb: 90BP -> 80BP - 85% -> 100% - Normal -> Rock
 - Double Hit: 90% -> 100%
+### Gen V
+- Smack Down: 50BP -> 55BP - Now deals 1.5x damage if the target is a flying type or is levitating.
+- Frost Breath: 90% -> 100%
+- Drill Run: 95% -> 100%
+- Hearth Stamp: 60BP -> 70BP
+- Leaf Tornado: 65B -> 70BP - 85% -> 90%
+- Tail Slap: 85% -> 100%
+- Gear Grind: 85% -> 90%
