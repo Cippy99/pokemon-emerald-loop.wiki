@@ -52,10 +52,61 @@ Here's a list of all TMs and HMs in the game and where to find them
 |TM48|Focus Blast|Fighting|Lilycove Dept. Store|
 |TM49|Energy Ball|Grass|Route 124|
 |TM50|Overheat|Fire|Seafloor Cavern|
-|TM51||||
-|TM52||||
-|TM53||||
-|TM54||||
-|TM55||||
-|TM||||
-|TM||||
+|TM51|False Swipe|Normal|Devon Corp.|
+|TM52|Scald|Water|Sootopolis City Gym|
+|TM53|Charge Beam|Electric|Trick House|
+|TM54|Incinerate|Fire|Mt. Chimney|
+|TM55|Brutal Swing|Dark|Slateport City|
+|TM56|Will-O-Wisp|Fire|Mt. Pyre|
+|TM57|Shadow Claw|Ghost|Route 108|
+|TM58|Payback|Dark|Route 111|
+|TM59|Smart Strike|Steel|Route 114|
+|TM60|Giga Impact|Normal|Lilycove Dept. Store|
+|TM61|Stone Edge|Rock|Lilycove Dept. Store|
+|TM62|Volt Switch|Electric|Mauville City|
+|TM63|Thunder Wave|Electric|Slateport City|
+|TM64|Gyro Ball|Steel|New Mauville|
+|TM65|Swords Dance|Normal|Sootopolis City|
+|TM66|Struggle Bug|Bug|Slateport City|
+|TM67|Bulldoze|Ground|Route 116|
+|TM68|Dark Pulse|Dark|Route 126|
+|TM69|Frost Breath|Ice|Shoal Cave|
+|TM70|Acrobatics|Flying|Trick House|
+|TM71|Rock Slide|Rock|Route 106|
+|TM72|X-Scissor|Bug|Route 110|
+|TM73|Dragon Tail|Dragon|Lilycove Dept. Store|
+|TM74|Infestation|Bug|Route 116|
+|TM75|Poison Jab|Poison|Petalburg City|
+|TM76|Grass Knot|Grass|Route 120|
+|TM77|Pluck|Flying|Route 118|
+|TM78|U-Turn|Bug|Route 127|
+|TM79|Substitute|Normal|Trick House|
+|TM80|Flash Cannon|Steel|Magma Hideout|
+|TM81|Wild Charge|Electric|Route 133|
+|TM82|Snarl|Dark|Route 105|
+|TM83|Nature Power|Normal|Fallarbor Town|
+|TM84|Power-Up Punch|Fighting|Route 119|
+|TM85|Dazzling Gleam|Fairy|Sealed Chamber|
+|TM86|Roost|Flying|Fortree City Gym|
+|TM87|Avalanche|Ice|Route 103|
+|TM88|Smack Down|Rock|Route 109|
+|TM89|Play Rough|Fairy|Route 119|
+|TM90|Mud Shot|Ground|Granite Cave|
+|TM91|Dragon Pulse|Dragon|Meteor Falls|
+|TM92|Draining Kiss|Fairy|Lilycove Dept. Store|
+|TM93|Hex|Ghost|Lilycove Dept. Store|
+|TM94|Hurricane|Flying|Lilycove Dept. Store|
+|TM95|Charm|Fairy|Route 117|
+|TM96|Hone Claws|Dark|Slateport City|
+|TM97|Retaliate|Normal|Route 113|
+|TM98|Rock Polish|Rock|Route 103|
+|TM99|Zen Headbutt|Psychic|Mossdeep City|
+|TM100|Confide|Normal|Petalburg Woods|
+|HM01|Cut|Grass|Rustboro City|
+|HM02|Fly|Flying|Route 119|
+|HM03|Surf|Water|Petalburg City|
+|HM04|Strength|Normal|Rusturf Tunnel|
+|HM05|Flash|Normal|Granite Cave|
+|HM06|Rock Smash|Fighting|Mauville City|
+|HM07|Waterfall|Water|Sootopolis City|
+|HM08|Dive|Water|Mossdeep City|
