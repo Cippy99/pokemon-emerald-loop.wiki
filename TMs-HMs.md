@@ -1,4 +1,4 @@
-Here's a list of all TMs and HMs in the game and where to find them
+Here's a list of all the TMs and HMs in the game and where to find them
 
 | # | Move | Type | Location |
 |---|------|------|----------|
