@@ -17,7 +17,7 @@ This ability has the same effect as the held item Metronome. It will boost conse
 Pokèmon with Monkey Brain: Pansage, Simisage, Pansear, Simisear, Panpour, Simipour.
 
 ## Modified Abilities
-These abilities keep their vanilla functionality, but have been given new effect to be more useful.
+These abilities keep their vanilla functionality, but have been given new a effect to be more useful.
 ### Run Away
 When the user is hit by a move and its HP are half or less (after the move deals damage), its speed is raised by one stage. Unlike Emergency Exit, this ability activates even if the user was below half HP before taking damage.
 
