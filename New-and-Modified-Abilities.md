@@ -1,6 +1,6 @@
 ## New Abilities
 ### Chloroboost
-This ability combines the effect of Chlorophyll and Solar Power into one single ability
+Chloroboost combines the effect of Chlorophyll and Solar Power into one single ability.
 
 Pokèmon with Chloroboost: Sunkern, Sunflora
 
@@ -9,12 +9,12 @@ The attack of the Pokèmon are super effective against bug types. For example, i
 
 A Pokèmon with Bug Eater is also immune to bug type moves and will restore 25% of its max HP when hit by one.
 
-Pokèmon with Bug Eater: Carnivine
+Pokèmon with Bug Eater: Carnivine.
 
 ### Monkey Brain
 This ability has the same effect as the held item Metronome. It will boost consecutive use of a move by 20% each time. The effect of Monkey Brain is not cumulable with the effect of the item Metronome.
 
-Pokèmon with Monkey Brain: Pansage, Simisage, Pansear, Simisear, Panpour, Simipour
+Pokèmon with Monkey Brain: Pansage, Simisage, Pansear, Simisear, Panpour, Simipour.
 
 ## Modified Abilities
 These abilities keep their vanilla functionality, but have been given new effect to be more useful.
