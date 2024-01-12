@@ -5,7 +5,7 @@ Chloroboost combines the effect of Chlorophyll and Solar Power into one single a
 Pokèmon with Chloroboost: Sunkern, Sunflora
 
 ### Bug Eater
-The attack of the Pokèmon are super effective against bug types. For example, if a Pokèmon with Bug Eater uses Bite Against a pure bug type Pokèmon it will deal 2x damage, but if will deal regular damage against a Bug/Fighting type.
+The attack of the Pokèmon are super effective against bug types. For example, if a Pokèmon with Bug Eater uses Bite against a pure bug type Pokèmon it will deal 2x damage, but if will deal regular damage against a Bug/Fighting type.
 
 A Pokèmon with Bug Eater is also immune to bug type moves and will restore 25% of its max HP when hit by one.
 
