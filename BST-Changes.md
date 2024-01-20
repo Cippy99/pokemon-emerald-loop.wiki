@@ -1,4 +1,4 @@
-Here's a list of all the Pokèmon that recieved a stat change.
+Here's a list of all the Pokèmon that hsd their base stats changed.
 ### Gen I
 - Pidgeot: +15 SpA
 - Wigglituff: +5 Def, +5 SpD
@@ -33,3 +33,21 @@ Here's a list of all the Pokèmon that recieved a stat change.
 - Tropius: +12 HP, +8 SpA
 - Chimecho: +10 SpA, +10 Spe
 - Luvdisc: +37 HP, +40 Atk, +40 SpA, +13 Spe
+
+### Gevn IV
+- Pachirisu: +20 SpA
+- Purugly: +10 HP
+- Chatot: +10 Def, +10 SpD
+- Carnivine: +10 HP, +10 Def, -20 SpA, +10 SpD
+- Lumineon: +30 SpA, +10 Spe
+
+### Gen V
+- Watchog: +20 HP
+- Liepard: +5 Atk, +5 SpA
+- Pidove, Tranquill, Unfezant: Swapped Atk with SpA
+- Swoobat: +10 HP, +10 SpA
+- Maractus: +10 SpD
+- Swanna: +5 Atk, +5 Def, +5 SpA, +5 SpD
+- Emolga: +10 Atk, +10 SpA
+- Heatmor: +8 Atk
+
