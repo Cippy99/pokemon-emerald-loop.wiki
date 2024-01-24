@@ -43,9 +43,31 @@ If an ability is **bolded** it means it's a completely new ability.
 |Finneon|**Dazzling**|Storm Drain|**Illuminate**|
 |Lumineon|**Dazzling**|Storm Drain|**Illuminate**|
 |Gallade|Steadfast|**Sharpness**|Justified|
-|||||
-|||||
-|||||
+|Watchog|Illuminate|_Analytic_|_Keen Eye_|
+|Pansage|Monkey Brain|-|Overgrow|
+|Simisage|Monkey Brain|-|Overgrow|
+|Pansear|Monkey Brain|-|Blaze|
+|Simisear|Monkey Brain|-|Blaze|
+|Panpour|Monkey Brain|-|Torrent|
+|Simipour|Monkey Brain|-|Torrent|
+|Woobat|Unaware|-|Simple|
+|Swoobat|Unaware|-|Simple|
+|Audino|Regenerator|-|_Healer_|
+|Leavanny|Swarm|Chlorophyll|**Sharpness**|
+|Maractus|Water Absorb|_Storm Drain_|Chlorophyll|
+|Ferrothorn|Iron Brabs|-|-|
+|Elgyem|_Analytic_|Synchronize|_Telepathy_|
+|Beheeyem|_Analytic_|Synchronize|_Telepathy_|
+|Stunfisk|Static|-|Sand Veil|
+|Golett|Iron Fist|-|No Guard|
+|Golurk|Iron Fist|-|No Guard|
+|Durant|Swarm|-|_Hustle_|
+|Diggersby|_Huge Power|-|_Cheek Pouch_|
+|Spritzee|_Aroma_Veil|-|_Healer_|
+|Aromatisse|_Aroma_Veil|-|_Healer_|
+|Dedenne|Cheek Pouch|_Plus_|_Pickup_|
+|Phantump|Natural Cure|_Harvest_|_Frisk_|
+|Trevenant|Natural Cure|_Harvest_|_Frisk_|
 |||||
 |||||
 |||||
