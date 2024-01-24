@@ -23,6 +23,32 @@ If an ability is **bolded** it means it's a completely new ability.
 |Ampharos|Static|**Mold Breaker**|Plus|
 |Sunkern|**Chloroboost**|-|**Seed Sower**|
 |Sunflora|**Chloroboost**|-|**Seed Sower**|
+|Girafarig|**Cud Chew**|**Armor Tail**|Sap Sipper|
+|Corsola|_Regenerator_|-|-|
+|Shiftry|Chlorophyl|**Wind Rider**|Pickpocket|
+|Sableye|Keen Eye|**Magic Bounce**|Prankster|
+|Camerupt|**Sheer Force**|Solid Rock|Anger Point|
+|Whiscash|Oblivious|-|Hydration|
+|Cradily|_Storm Drain_|-|_Suction Cups|
+|Shuppet|_Cursed Body_|-|_Insomnia_|
+|Banette|_Cursed Body_|**Prankster**|_Insomnia_|
+|Galie|Inner Focus|**Refrigerate**|Moody|
+|Luvdisc|**Technician**|-|-|
+|Kricketune|**Sharpness**|_Technician_|_Swarm_|
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
+|||||
 
 
 
