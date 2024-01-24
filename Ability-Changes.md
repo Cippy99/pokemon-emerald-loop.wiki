@@ -29,17 +29,20 @@ If an ability is **bolded** it means it's a completely new ability.
 |Sableye|Keen Eye|**Magic Bounce**|Prankster|
 |Camerupt|**Sheer Force**|Solid Rock|Anger Point|
 |Whiscash|Oblivious|-|Hydration|
-|Cradily|_Storm Drain_|-|_Suction Cups|
+|Cradily|_Storm Drain_|-|_Suction Cups_|
 |Shuppet|_Cursed Body_|-|_Insomnia_|
 |Banette|_Cursed Body_|**Prankster**|_Insomnia_|
 |Galie|Inner Focus|**Refrigerate**|Moody|
 |Luvdisc|**Technician**|-|-|
 |Kricketune|**Sharpness**|_Technician_|_Swarm_|
-|||||
-|||||
-|||||
-|||||
-|||||
+|Buneary|Run Away|**Scrappy**|Limber|
+|Lopunny|Cute Charm|**Scrappy**|Limber|
+|Croagunk|_Poison Touch_|Dry Skin|_Anticipation_|
+|Toxicroak|_Poison Touch_|Dry Skin|_Anticipation_|
+|Carnivine|**Bug Eater**|-|-|
+|Finneon|**Dazzling**|Storm Drain|**Illuminate**|
+|Lumineon|**Dazzling**|Storm Drain|**Illuminate**|
+|Gallade|Steadfast|**Sharpness**|Justified|
 |||||
 |||||
 |||||
