@@ -51,3 +51,10 @@ Here's a list of all the Pokèmon that hsd their base stats changed.
 - Emolga: +10 Atk, +10 SpA
 - Heatmor: +8 Atk
 
+### Gen VI
+- Aromaisse: +10 SpD
+- Dedenne: +5 SpA, +10 SpD
+
+### Gen VII
+- Komala: +10 HP
+
