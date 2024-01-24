@@ -1,0 +1,29 @@
+Here's a list of Pokèmon that had their abilities changed.
+
+If an ability is in _italic_ it means that the pokemon already had that ability and has just been swapped for another one. This is useful because a pokèmon has less chance to have its hidden ability than a normal one. 
+
+If an ability is **bolded** it means it's a completely new ability.
+ 
+|Pokèmon | Ability 1 | Ability 2 | Hidden Ability |
+|--------|-----------|-----------|----------------|
+|Pidgeot|Keen Eye|**No Guard**|Big Pecks|
+|Spearow|_Sniper_|-|_Keen Eye_|
+|Fearow|_Sniper_|-|_Keen Eye_|
+|Farfetch'd|_Defiant_| Inner Focus|_Keen Eye_|
+|Muk|Stench|_Poison Touch_|_Sticky Hold_|
+|Drowzee|Insomnia|_Inner Focus_|**Psychic Surge**|
+|Hypno|Insomnia|_Inner Focus_|**Psychic Surge**|
+|Krabby|_Sheer Force_|Shell Armor|_Hyper Cutter_|
+|Kingler|_Sheer Force_|Shell Armor|_Hyper Cutter_|
+|Seaking|_Lightning Rod_|Water Veil|_Swift Swim_|
+|Mr. Mime|_Technician_|Filter|_Soundproof_|
+|Ledyba|Swarm|_Rattled_|_Early Bird_|
+|Ledian|Swarm|_Iron Fist_|_Early Bird_|
+|Ariados|Swarm|**Sharpness**|Sniper|
+|Ampharos|Static|**Mold Breaker**|Plus|
+|Sunkern|**Chloroboost**|-|**Seed Sower**|
+|Sunflora|**Chloroboost**|-|**Seed Sower**|
+
+
+
+
