@@ -1,3 +1,25 @@
+### Level Up Evolutions
+|Pokèmon|Evolves Into|Method|
+|-------|------------|------|
+|Larvesta|Volcarona|Level 52|
+|Rufflett|Braviary|Level 40|
+|Vullaby|Mandibuzz|Level 40|
+|Pawniard|Bisharp|Level 39|
+|Mienfoo|Mienshao|Level 38|
+|Dreepy|Drakloak|Level 40|
+|Klink|Klang|Level 33|
+|Klang|Klinklang|Level 44|
+|Vanillite|Vanillish|Level 30|
+|Vanillish|Vanilluxe|Level 42|
+|Trapinch|Vibrava|Level 30|
+|Vibrava|Flygon|Level 40|
+|Spheal|Sealeo|Level 27|
+|Sealeo|Walrein|Level 39|
+|Golett|Golurk|Level 37|
+|Rhyhorn|Rhydon|Level 35|
+|Glameow|Purugly|Level 30|
+|Goldeen|Seaking|Level 28|
+
 ### Friendship Evolutions
 |Pokèmon|Evolves Into|Method|
 |-------|------------|------|
@@ -24,7 +46,7 @@ Non-stone items are not consumed upon evolution
 |Quilava|Typhlosion Hisui|Level 36 holding Spell Tag|
 |Dewott|Samurott Hisui|Level 36 holding Black Glasses|
 |Petillil|Lilligant Hisui|Level up **holding** Sun Stone|
-|Rufflet|Braviary Hisui|Level 54 holding Twisted Spoon|
+|Rufflet|Braviary Hisui|Level 40 holding Twisted Spoon|
 |Goomy|Sligoo Hisui|Level 40 holding Iron Plate|
 |Bergmite|Avalugg Hisui|Level 37 holding Hard Rock|
 |Dartrix|Decidueye Hisui|Level 34 holding Black Belt|
