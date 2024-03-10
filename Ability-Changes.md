@@ -52,6 +52,7 @@ If an ability is **bolded** it means it's a completely new ability.
 |Finneon|**Dazzling**|Storm Drain|**Illuminate**|
 |Lumineon|**Dazzling**|Storm Drain|**Illuminate**|
 |Gallade|Steadfast|**Sharpness**|Justified|
+|Patrat|Illuminate|_Analytic_|_Keen Eye_|
 |Watchog|Illuminate|_Analytic_|_Keen Eye_|
 |Pansage|Monkey Brain|-|Overgrow|
 |Simisage|Monkey Brain|-|Overgrow|
