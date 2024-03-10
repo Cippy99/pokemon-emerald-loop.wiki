@@ -38,7 +38,7 @@ If an ability is **bolded** it means it's a completely new ability.
 |Cradily|_Storm Drain_|-|_Suction Cups_|
 |Shuppet|_Cursed Body_|**Prankster**|_Insomnia_|
 |Banette|_Cursed Body_|**Prankster**|_Insomnia_|
-|Galie|Inner Focus|**Refrigerate**|Moody|
+|Glalie|Inner Focus|**Refrigerate**|Moody|
 |Luvdisc|**Technician**|-|-|
 |Kricketot|Shed Skin|_Run Away_|**Swarm**|
 |Kricketune|**Sharpness**|_Technician_|_Swarm_|
