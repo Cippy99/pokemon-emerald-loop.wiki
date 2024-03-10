@@ -79,12 +79,12 @@ If an ability is **bolded** it means it's a completely new ability.
 |Dedenne|Cheek Pouch|_Plus_|_Pickup_|
 |Phantump|Natural Cure|_Harvest_|_Frisk_|
 |Trevenant|Natural Cure|_Harvest_|_Frisk_|
+|Pumpkaboo|Pickup|_Insomnia_|_Frisk_|
+|Gourgeist|Pickup|_Insomnia_|_Frisk_|
 |Cutiefly|Shield Dust|-|Sweet Veil|
 |Ribombee|Shield Dust|-|Sweet Veil|
 |Stufful|Fluffy|-|Charm|
 |Bewear|Fluffy|-|Unnerve|
-|Pumpkaboo|Pickup|_Insomnia_|_Frisk_|
-|Gourgeist|Pickup|_Insomnia_|_Frisk_|
 
 
 
