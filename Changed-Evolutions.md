@@ -18,6 +18,8 @@
 |Golett|Golurk|Level 37|
 |Rhyhorn|Rhydon|Level 35|
 |Glameow|Purugly|Level 30|
+|Ponyta|Rapidash|Level 30|
+|Ponyta Galar|Rapidash Galar|Level 30|
 |Goldeen|Seaking|Level 28|
 
 ### Friendship Evolutions
