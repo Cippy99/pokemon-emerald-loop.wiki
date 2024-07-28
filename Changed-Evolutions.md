@@ -63,3 +63,4 @@ Non-stone items are not consumed upon evolution
 - Pokèmon that evolved in certain locations (like Leafeon and Glaceon) can evolve using stones like in gen VIII and onward.
 - Combee and Salandit are now 100% female, so they always evolve
 - Pancham, Inkay and Sliggoo evolves normally via level up
+- Yamask Galar evolves into Runerigus at level 39
