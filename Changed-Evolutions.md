@@ -9,8 +9,6 @@
 |Dreepy|Drakloak|Level 40|
 |Klink|Klang|Level 33|
 |Klang|Klinklang|Level 44|
-|Vanillite|Vanillish|Level 30|
-|Vanillish|Vanilluxe|Level 42|
 |Trapinch|Vibrava|Level 30|
 |Vibrava|Flygon|Level 40|
 |Spheal|Sealeo|Level 27|
