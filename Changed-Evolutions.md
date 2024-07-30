@@ -15,7 +15,6 @@
 |Vibrava|Flygon|Level 40|
 |Spheal|Sealeo|Level 27|
 |Sealeo|Walrein|Level 39|
-|Golett|Golurk|Level 37|
 |Rhyhorn|Rhydon|Level 35|
 |Slugma|Magcargo|Level 32|
 |Glameow|Purugly|Level 30|
