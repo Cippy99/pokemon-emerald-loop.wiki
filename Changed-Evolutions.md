@@ -28,6 +28,7 @@
 |Eevee|Espeon|Level 28 (Day)|
 |Eevee|Umbreon|Level 28 (Night)|
 |Eevee|Sylveon|Dawn Stone|
+|Chansey|Blissey|Level 40|
 |Togepi|Togetic|Level 17|
 |Buneary|Lopunny|Level 32|
 |Munchlax|Snorlax|Level 35|
