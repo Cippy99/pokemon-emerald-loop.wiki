@@ -35,7 +35,6 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 ### Gen II
 - Triple Kick: 10BP -> 18BP (Avg. BP 47.1 -> 84.7)
 - Octazooka: 65BP -> 100BP - Chance to lower accuracy 50% -> 40%
-- Bone Club: 90% -> 100%
 - Steel Wing: 90% -> 100%
 - Iron Tail: 75% -> 85%
 - Whirlpool: 35BP -> 45BP - 85% -> 100%
