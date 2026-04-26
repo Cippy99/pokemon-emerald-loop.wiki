@@ -59,7 +59,6 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Air Slash: 95% -> 100%
 - Dragon Pulse: 85BP -> 90BP
 - Mud Bomb: 65B -> 70BP - 85% -> 90%
-- Zen Headbutt: 90% -> 100%
 - Mirror Shot: 65B -> 70BP - 85% -> 90%
 - Rock Climb: 90BP -> 80BP - 85% -> 100% - Normal -> Rock
 - Double Hit: 90% -> 100%
