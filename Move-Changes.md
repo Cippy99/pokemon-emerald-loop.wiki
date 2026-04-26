@@ -74,7 +74,7 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Belch: 90% -> 100%
 - Infestation: 20BP -> 45BP
 ### Gen VII
-- Spirit Shackle: 80BP -> 85BP
+- Spirit Shackle: 80BP -> 90BP
 - High Horsepower: 95% -> 100%
 ### Gen VIII
 - Dragon Darts: 50BP -> 45BP
