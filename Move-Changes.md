@@ -83,8 +83,6 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Drum Beating: 80BP -> 70BP
 - Snap Trap: 35BP -> 45BP
 - Pyro Ball: 120BP -> 110BP
-- Apple Acid: 80BP -> 75BP
-- Grav Apple: 80BP -> 75BP
 - Strange Steam: 95% -> 100%
 - Rising Voltage: If electric terrain is active, move is boosted by 1.5x instead of 2x
 - Esper Wing: 80BP -> 75 BP
