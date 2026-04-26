@@ -58,9 +58,6 @@ Here's a list of moves that has been modified. All moves not listed here remain 
 - Aqua Tail: 90% -> 95%
 - Air Slash: 95% -> 100%
 - Dragon Pulse: 85BP -> 90BP
-- Thunder Fang: 95% -> 100%
-- Ice Fang: 95% -> 100%
-- Fire Fang: 95% -> 100%
 - Mud Bomb: 65B -> 70BP - 85% -> 90%
 - Zen Headbutt: 90% -> 100%
 - Mirror Shot: 65B -> 70BP - 85% -> 90%
