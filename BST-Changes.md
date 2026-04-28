@@ -52,7 +52,7 @@ Here's a list of all the Pokèmon that hsd their base stats changed.
 - Heatmor: +8 Atk
 
 ### Gen VI
-- Aromaisse: +10 SpD
+- Aromatisse: +10 SpD
 - Dedenne: +5 SpA, +10 SpD
 
 ### Gen VII
